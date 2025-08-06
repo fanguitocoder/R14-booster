@@ -1,0 +1,13 @@
+## Interface: 11404
+## Title: R14 Booster Helper
+## Notes: AI Helper Addon for R14 Booster - Provides detailed game state information
+## Author: R14 Booster Team
+## Version: 1.0.0
+## SavedVariables: R14BoosterDB
+
+# Core files
+R14Booster.lua
+R14BoosterUI.lua
+R14BoosterData.lua
+R14BoosterCombat.lua
+R14BoosterBattleground.lua 

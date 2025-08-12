@@ -1,0 +1,31 @@
+{
+    "name": "Strategic Positioning",
+    "description": "Move to high ground or cover for PvP advantage",
+    "situation": "positioning",
+    "strategy": "Move to strategic position, turn to face direction, strafe for optimal angle",
+    "movements": [
+        {
+            "key": "w",
+            "duration": 3.0,
+            "wait": 0.5,
+            "description": "Move to high ground or cover (15 yards)"
+        },
+        {
+            "key": "a",
+            "duration": 0.25,
+            "wait": 0.5,
+            "description": "Turn to face strategic direction (90 degrees)"
+        },
+        {
+            "key": "q",
+            "duration": 1.0,
+            "wait": 0.5,
+            "description": "Strafe left for optimal position (5 yards)"
+        },
+        {
+            "wait": 1.0,
+            "description": "Brief pause for positioning"
+        }
+    ],
+    "notes": "Use this when you need better positioning for PvP. Move to high ground, turn to face the right direction, then strafe for the perfect angle."
+}

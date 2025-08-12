@@ -1,0 +1,25 @@
+{
+    "name": "Strategic Retreat",
+    "description": "Move to safe position when under attack",
+    "situation": "retreat",
+    "strategy": "Turn around and move to safety",
+    "movements": [
+        {
+            "key": "a",
+            "duration": 0.5,
+            "wait": 0.3,
+            "description": "Turn around 180 degrees (away from danger)"
+        },
+        {
+            "key": "w",
+            "duration": 6.0,
+            "wait": 0.5,
+            "description": "Move back to safe position (30 yards)"
+        },
+        {
+            "wait": 1.0,
+            "description": "Brief pause to assess situation"
+        }
+    ],
+    "notes": "Use this when you're being attacked and need to retreat. The 180-degree turn gets you facing away from danger."
+}

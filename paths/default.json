@@ -1,0 +1,25 @@
+{
+    "name": "Default Movement",
+    "description": "Conservative positioning and observation",
+    "situation": "default",
+    "strategy": "Small movements for positioning without being too aggressive",
+    "movements": [
+        {
+            "key": "w",
+            "duration": 1.0,
+            "wait": 1.0,
+            "description": "Small forward movement for positioning (5 yards)"
+        },
+        {
+            "wait": 2.0,
+            "description": "Brief pause to observe surroundings"
+        },
+        {
+            "key": "q",
+            "duration": 0.6,
+            "wait": 1.0,
+            "description": "Small strafe for better angle (3 yards)"
+        }
+    ],
+    "notes": "Use this as a fallback when no specific situation is detected. Keeps character active without making major position changes."
+}

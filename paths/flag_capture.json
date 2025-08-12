@@ -1,0 +1,25 @@
+{
+    "name": "Flag Capture Strategy",
+    "description": "Move to flag for capture",
+    "situation": "flag_capture",
+    "strategy": "Turn towards flag, move forward to capture position",
+    "movements": [
+        {
+            "key": "a",
+            "duration": 0.125,
+            "wait": 0.3,
+            "description": "Turn left 45 degrees towards flag"
+        },
+        {
+            "key": "w",
+            "duration": 5.0,
+            "wait": 0.5,
+            "description": "Move forward to flag (25 yards)"
+        },
+        {
+            "wait": 1.0,
+            "description": "Brief pause for positioning at flag"
+        }
+    ],
+    "notes": "Use this when you see a flag that can be captured. Adjust the turn duration if 45 degrees isn't enough."
+}

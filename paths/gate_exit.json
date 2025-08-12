@@ -1,0 +1,37 @@
+{
+    "name": "Gate Exit Strategy",
+    "description": "Efficient exit from gate with strategic positioning",
+    "situation": "gate_exit",
+    "strategy": "Move out of gate, turn left for strategic direction, advance to position, turn right to face enemy base",
+    "movements": [
+        {
+            "key": "q",
+            "duration": 3.0,
+            "wait": 0.5,
+            "description": "Move left out of gate (20 yards)"
+        },
+        {
+            "key": "w",
+            "duration": 30,
+            "wait": 90,
+            "description": "Move forward to the gate"
+        },
+        {
+            "wait": 1.0,
+            "description": "Brief pause for positioning"
+        },
+        {
+            "key": "q",
+            "duration": 0.1,
+            "wait": 0.5,
+            "description": "Turn right 90 degrees to face enemy base"
+        },
+        {
+            "key": "w",
+            "duration": 25,
+            "wait": 0.5,
+            "description": "Move forward exiting the gate"
+        }
+    ],
+    "notes": "This path gets you out of the gate and into a good strategic position. Adjust durations based on your movement speed calibration."
+}

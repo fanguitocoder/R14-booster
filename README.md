@@ -14,28 +14,58 @@ This project combines computer vision with Arduino control to automatically dete
 - Python 3.8+
 - Arduino with serial communication capability
 - WoW Classic Era installed
+- OpenAI API key
 
 ### Installation
 ```bash
 # Install dependencies
 pip install -r requirements.txt
 
+# Run setup to configure your environment
+python setup.py
+
 # Connect Arduino and upload the controller sketch
 # (arduino_controller.ino)
 ```
+
+## 🔐 Security & API Keys
+
+### OpenAI API Key Setup
+1. **Get your API key** from [OpenAI Platform](https://platform.openai.com/api-keys)
+2. **Create a `.env` file** in the project root:
+   ```
+   OPENAI_API_KEY=your_actual_api_key_here
+   ```
+3. **Never commit your API key** - the `.gitignore` file protects sensitive data
+
+### Environment Variables
+The system uses environment variables for security:
+- `OPENAI_API_KEY` - Your OpenAI API key (required)
+- `ARDUINO_PORT` - Arduino port (optional, auto-detected)
+- `ARDUINO_BAUDRATE` - Arduino baud rate (optional, default: 9600)
+
+### Security Features
+- ✅ **API keys never stored in code**
+- ✅ **Environment variables for sensitive data**
+- ✅ **Comprehensive .gitignore** protects secrets
+- ✅ **Debug screenshots** saved locally only
+- ✅ **Cache files** excluded from git
 
 ## 📋 Button Mapping
 
 The system maps button names to WoW Classic UI button names:
 
-| Button Name | WoW UI Button Name |
-|-------------|-------------------|
-| Join Battle | BattlefieldFrameJoinButton |
-| Enter Battle | PVPReadyDialogEnterBattleButton |
-| Leave Battleground | WorldStateScoreFrameLeaveButton |
-| Cancel Queue | BattlefieldFrameCancelButton |
-| Queue as Group | BattlefieldFrameGroupJoinButton |
-| Confirm PvP Queue | StaticPopup1Button1 |
+| Button Name | WoW UI Button Name | Action |
+|-------------|-------------------|---------|
+| Login | ENTER | Single ENTER key press |
+| Connect | ENTER | Single ENTER key press |
+| Enter World | ENTER | Single ENTER key press |
+| Join Battle | BattlefieldFrameJoinButton | `/click` command |
+| Enter Battle | PVPReadyDialogEnterBattleButton | `/click` command |
+| Leave Battleground | WorldStateScoreFrameLeaveButton | `/click` command |
+| Cancel Queue | BattlefieldFrameCancelButton | `/click` command |
+| Queue as Group | BattlefieldFrameGroupJoinButton | `/click` command |
+| Confirm PvP Queue | StaticPopup1Button1 | `/click` command |
 
 ## 🚀 Usage
 
@@ -80,16 +110,25 @@ python describe_image.py --display=2
 
 ## 🎮 Arduino Commands
 
-When a button is detected, the system sends these commands to Arduino:
+When a button is detected, the system sends commands to Arduino based on the button type:
 
+### For ENTER Buttons (Login, Connect, Enter World):
+- **Single ENTER key press** - Activates the default button
+
+### For Regular Buttons:
 1. **Enter** - Opens chat
 2. **Type**: `/click <ButtonUIName>` - The WoW command
 3. **Enter** - Executes the command
 
-Example for "Join Battle":
+**Example for "Join Battle":**
 ```
 Enter
 /click BattlefieldFrameJoinButton
+Enter
+```
+
+**Example for "Login":**
+```
 Enter
 ```
 

@@ -1,3 +1,0 @@
-([('R14Booster_Detector',
-   '/Users/jommy/Documents/WORK/r14-booster/dist/R14Booster_Detector',
-   'EXECUTABLE')],)

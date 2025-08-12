@@ -60,10 +60,17 @@ screenshots/
 *.jpg
 *.jpeg
 
+# Large files and archives
+arduino-ide.zip
+*.zip
+*.tar.gz
+*.rar
+
 # Cache files
 *.cache
 cache/
 .cache/
+*.pkl
 
 # Logs
 *.log
